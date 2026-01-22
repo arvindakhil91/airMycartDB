@@ -1,0 +1,38 @@
+:root {
+  font-family: 'Space Grotesk', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #f8f8ff;
+  background-color: #050814;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --accent-300: #ffd8a8;
+  --accent-400: #ffb46b;
+  --accent-500: #ff8c4c;
+  --gray-20: #f2f4ff;
+  --gray-50: #e9ecff;
+  --gray-100: #c9cee4;
+  --gray-200: #9ba1c2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #111633, #050814 65%);
+  color: var(--gray-20);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+table {
+  font-family: inherit;
+}
